@@ -1,0 +1,325 @@
+{
+  "storeName": "Moda Dünyası",
+  "slider": [
+    {
+      "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=600&fit=crop",
+      "title": "Modaya İlk Adım",
+      "description": "En yeni koleksiyonlar ve trend kıyafetlerle gardırobunuzu yenileyin"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1200&h=600&fit=crop",
+      "title": "Stil ve Zarafet",
+      "description": "Her zevke uygun, kaliteli ve şık kıyafet seçenekleri"
+    },
+    {
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&h=600&fit=crop",
+      "title": "Özel İndirimler",
+      "description": "Sezon sonu indirimleri ve özel kampanyalarla avantajlı alışveriş"
+    }
+  ],
+  "categories": [
+    {
+      "id": "kadin",
+      "name": "Kadın Kıyafetleri",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=400&fit=crop",
+      "description": "Kadın giyim koleksiyonumuz"
+    },
+    {
+      "id": "erkek",
+      "name": "Erkek Kıyafetleri",
+      "image": "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&h=400&fit=crop",
+      "description": "Erkek giyim koleksiyonumuz"
+    },
+    {
+      "id": "cocuk",
+      "name": "Çocuk Kıyafetleri",
+      "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=400&fit=crop",
+      "description": "Çocuk giyim koleksiyonumuz"
+    },
+    {
+      "id": "ayakkabi",
+      "name": "Ayakkabı",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=400&fit=crop",
+      "description": "Ayakkabı koleksiyonumuz"
+    },
+    {
+      "id": "canta",
+      "name": "Çanta & Aksesuar",
+      "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=400&fit=crop",
+      "description": "Çanta ve aksesuar koleksiyonumuz"
+    },
+    {
+      "id": "takim",
+      "name": "Takım Elbise",
+      "image": "https://images.unsplash.com/photo-1594938291221-94f313af9782?w=400&h=400&fit=crop",
+      "description": "Takım elbise koleksiyonumuz"
+    }
+  ],
+  "products": {
+    "kadin": [
+      {
+        "id": 1,
+        "name": "Kadın Elbise - Klasik",
+        "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop",
+        "images": [
+          "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=800&fit=crop",
+          "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&h=800&fit=crop",
+          "https://images.unsplash.com/photo-1506629905607-ccf8a0c0e5c0?w=600&h=800&fit=crop"
+        ],
+        "price": 599,
+        "oldPrice": 799,
+        "description": "Şık ve zarif klasik kesim elbise",
+        "details": "Bu zarif klasik kesim elbise, özel günleriniz için mükemmel bir seçim. Yüksek kaliteli kumaştan üretilmiştir ve rahat bir kullanım sunar. Klasik tasarımı ile her zaman şık görünmenizi sağlar. Ofis, akşam yemeği veya özel etkinlikler için idealdir.",
+        "features": ["%100 Pamuk", "Makine yıkanabilir", "Klasik kesim", "Rahat kullanım"],
+        "sizes": ["S", "M", "L", "XL"],
+        "colors": ["Siyah", "Beyaz", "Krem"]
+      },
+      {
+        "id": 2,
+        "name": "Kadın Gömlek - Beyaz",
+        "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop",
+        "images": [
+          "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&h=800&fit=crop",
+          "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=800&fit=crop",
+          "https://images.unsplash.com/photo-1506629905607-ccf8a0c0e5c0?w=600&h=800&fit=crop"
+        ],
+        "price": 299,
+        "oldPrice": null,
+        "description": "Klasik beyaz gömlek, ofis ve günlük kullanım için ideal",
+        "details": "Klasik beyaz gömlek, gardırobunuzun vazgeçilmez parçası. Ofis ve günlük kullanım için mükemmel. Yüksek kaliteli pamuklu kumaştan üretilmiştir. Ütü tutmayan özelliği ile pratik kullanım sunar.",
+        "features": ["%100 Pamuk", "Ütü tutmaz", "Klasik kesim", "Günlük kullanım"],
+        "sizes": ["S", "M", "L", "XL"],
+        "colors": ["Beyaz"]
+      },
+      {
+        "id": 3,
+        "name": "Kadın Pantolon - Slim Fit",
+        "image": "https://images.unsplash.com/photo-1506629905607-ccf8a0c0e5c0?w=400&h=500&fit=crop",
+        "price": 449,
+        "oldPrice": 599,
+        "description": "Rahat ve şık slim fit pantolon"
+      },
+      {
+        "id": 4,
+        "name": "Kadın Ceket - Blazer",
+        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
+        "price": 799,
+        "oldPrice": 999,
+        "description": "Profesyonel görünüm için klasik blazer"
+      },
+      {
+        "id": 5,
+        "name": "Kadın Etek - Midi",
+        "image": "https://images.unsplash.com/photo-1594633313593-bab3825d0caf?w=400&h=500&fit=crop",
+        "price": 349,
+        "oldPrice": null,
+        "description": "Zarif midi etek, her kombinasyona uygun"
+      },
+      {
+        "id": 6,
+        "name": "Kadın Mont - Kış",
+        "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&h=500&fit=crop",
+        "price": 1299,
+        "oldPrice": 1599,
+        "description": "Sıcak ve şık kış montu"
+      }
+    ],
+    "erkek": [
+      {
+        "id": 7,
+        "name": "Erkek Gömlek - Klasik",
+        "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=400&h=500&fit=crop",
+        "images": [
+          "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&h=800&fit=crop",
+          "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&h=800&fit=crop",
+          "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=800&fit=crop"
+        ],
+        "price": 399,
+        "oldPrice": 499,
+        "description": "Klasik kesim erkek gömleği",
+        "details": "Profesyonel görünüm için klasik kesim erkek gömleği. İş hayatında ve özel günlerde şık görünmenizi sağlar. Yüksek kaliteli kumaştan üretilmiştir ve uzun süre dayanıklılık sunar.",
+        "features": ["%100 Pamuk", "Klasik kesim", "Profesyonel görünüm", "Dayanıklı"],
+        "sizes": ["S", "M", "L", "XL", "XXL"],
+        "colors": ["Beyaz", "Mavi", "Pembe"]
+      },
+      {
+        "id": 8,
+        "name": "Erkek Pantolon - Klasik",
+        "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop",
+        "price": 549,
+        "oldPrice": null,
+        "description": "Rahat ve dayanıklı klasik pantolon"
+      },
+      {
+        "id": 9,
+        "name": "Erkek Ceket - Spor",
+        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
+        "price": 899,
+        "oldPrice": 1199,
+        "description": "Günlük kullanım için spor ceket"
+      },
+      {
+        "id": 10,
+        "name": "Erkek Tişört - Polo",
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+        "price": 249,
+        "oldPrice": 299,
+        "description": "Rahat ve şık polo tişört"
+      },
+      {
+        "id": 11,
+        "name": "Erkek Mont - Kış",
+        "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
+        "price": 1499,
+        "oldPrice": 1799,
+        "description": "Sıcak tutan kış montu"
+      },
+      {
+        "id": 12,
+        "name": "Erkek Kısa Kollu - Yaz",
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+        "price": 199,
+        "oldPrice": null,
+        "description": "Yaz için ideal kısa kollu tişört"
+      }
+    ],
+    "cocuk": [
+      {
+        "id": 13,
+        "name": "Çocuk Tişört - Desenli",
+        "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=500&fit=crop",
+        "price": 149,
+        "oldPrice": 199,
+        "description": "Renkli ve eğlenceli çocuk tişörtü"
+      },
+      {
+        "id": 14,
+        "name": "Çocuk Pantolon - Spor",
+        "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=500&fit=crop",
+        "price": 249,
+        "oldPrice": null,
+        "description": "Rahat hareket için spor pantolon"
+      },
+      {
+        "id": 15,
+        "name": "Çocuk Elbise - Prenses",
+        "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=500&fit=crop",
+        "price": 399,
+        "oldPrice": 499,
+        "description": "Özel günler için prenses elbisesi"
+      },
+      {
+        "id": 16,
+        "name": "Çocuk Mont - Kış",
+        "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=500&fit=crop",
+        "price": 599,
+        "oldPrice": 799,
+        "description": "Sıcak tutan çocuk kış montu"
+      }
+    ],
+    "ayakkabi": [
+      {
+        "id": 17,
+        "name": "Spor Ayakkabı - Erkek",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop",
+        "price": 799,
+        "oldPrice": 999,
+        "description": "Rahat ve dayanıklı spor ayakkabı"
+      },
+      {
+        "id": 18,
+        "name": "Klasik Ayakkabı - Erkek",
+        "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop",
+        "price": 899,
+        "oldPrice": null,
+        "description": "İş ve özel günler için klasik ayakkabı"
+      },
+      {
+        "id": 19,
+        "name": "Kadın Topuklu - Siyah",
+        "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop",
+        "price": 649,
+        "oldPrice": 799,
+        "description": "Şık ve zarif topuklu ayakkabı"
+      },
+      {
+        "id": 20,
+        "name": "Kadın Bot - Kış",
+        "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop",
+        "price": 1199,
+        "oldPrice": 1499,
+        "description": "Sıcak ve şık kış botu"
+      }
+    ],
+    "canta": [
+      {
+        "id": 21,
+        "name": "Kadın Çanta - El",
+        "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=500&fit=crop",
+        "price": 499,
+        "oldPrice": 699,
+        "description": "Şık ve zarif el çantası"
+      },
+      {
+        "id": 22,
+        "name": "Sırt Çantası - Spor",
+        "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=500&fit=crop",
+        "price": 399,
+        "oldPrice": null,
+        "description": "Günlük kullanım için spor sırt çantası"
+      },
+      {
+        "id": 23,
+        "name": "Kadın Çanta - Omuz",
+        "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=500&fit=crop",
+        "price": 449,
+        "oldPrice": 599,
+        "description": "Pratik omuz çantası"
+      },
+      {
+        "id": 24,
+        "name": "Erkek Çanta - Laptop",
+        "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=500&fit=crop",
+        "price": 599,
+        "oldPrice": 799,
+        "description": "İş için ideal laptop çantası"
+      }
+    ],
+    "takim": [
+      {
+        "id": 25,
+        "name": "Takım Elbise - Klasik",
+        "image": "https://images.unsplash.com/photo-1594938291221-94f313af9782?w=400&h=500&fit=crop",
+        "price": 2499,
+        "oldPrice": 2999,
+        "description": "Profesyonel görünüm için klasik takım elbise"
+      },
+      {
+        "id": 26,
+        "name": "Takım Elbise - Slim Fit",
+        "image": "https://images.unsplash.com/photo-1594938291221-94f313af9782?w=400&h=500&fit=crop",
+        "price": 2799,
+        "oldPrice": null,
+        "description": "Modern slim fit takım elbise"
+      },
+      {
+        "id": 27,
+        "name": "Takım Elbise - Üç Parça",
+        "image": "https://images.unsplash.com/photo-1594938291221-94f313af9782?w=400&h=500&fit=crop",
+        "price": 3299,
+        "oldPrice": 3999,
+        "description": "Özel günler için üç parça takım elbise"
+      }
+    ]
+  },
+  "contact": {
+    "address": "Moda Caddesi, Şık Sokak No:45\nİstanbul, Türkiye",
+    "phone": "+90 (212) 555 12 34",
+    "email": "info@modadunyasi.com",
+    "hours": "Pazartesi - Cumartesi: 09:00 - 21:00\nPazar: 11:00 - 19:00",
+    "map": {
+      "lat": 41.0082,
+      "lng": 28.9784
+    }
+  }
+}
